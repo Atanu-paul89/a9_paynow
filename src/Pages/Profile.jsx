@@ -69,7 +69,7 @@ const Profile = () => {
                 <div className="relative w-32 h-32 rounded-full overflow-hidden mx-auto mb-4">
                     <img
                         src={user?.photoURL || 'https://via.placeholder.com/300/804AC4/FFFFFF?Text=User'}
-                        alt={`<div><RxAvatar  size={30}/></div>`}
+                        alt='...Profile'
                         className="object-cover w-full h-full"
                     />
                 </div>
