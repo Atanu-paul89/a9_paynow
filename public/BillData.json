@@ -1,0 +1,147 @@
+
+
+  [
+    {
+    "id": "wasa4321",
+    "service_name": "Water Bill",
+    "company_name": "Chittagong WASA",
+    "image": "/wasa.jpeg",
+    "account_details": {
+    "account_number": "CWASA987654321",
+    "customer_name": "Shatadru Paul"  
+    },
+    "billing_period": {
+    "month": "April 2025",
+    "start_date": "2025-04-01",
+    "end_date": "2025-04-30"
+    },
+    "current_bill_amount_bdt": 550.75,
+    "due_date": "20-05-2025",
+    "status": "Due",
+    "short_description": "Monthly water consumption bill for residential connection.",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Bank Transfer"]
+    },
+    {
+    "id": "kgdcl3344",
+    "service_name": "Gas Bill",
+    "company_name": "Karnaphuli Gas Distribution Co. Ltd. (KGDCL)",
+    "image": "/gas.jpg",
+    "account_details": {
+    "account_number": "KGDCL11223344",
+    "customer_name": "Shatadru Paul"  
+    },
+    "billing_period": {
+    "month": "April 2025",
+    "start_date": "2025-04-01",
+    "end_date": "2025-04-30"
+    },
+    "current_bill_amount_bdt": 1080.00,
+    "due_date": "15-05-2025",
+    "status": "Due",
+    "short_description": "Monthly natural gas bill (non-metered residential double burner).",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Bank Transfer", "Card"]
+    },
+    {
+    "id": "bpdb7788",
+    "service_name": "Electricity Bill",
+    "company_name": "Bangladesh Power Development Board (BPDB) - Chittagong South",
+    "image": "/electric.jpg",
+    "account_details": {
+    "account_number": "BPDBCHT55667788",
+    "customer_name": "Shatadru Paul"  
+    },
+    "billing_period": {
+    "month": "April 2025",
+    "start_date": "2025-04-05",
+    "end_date": "2025-05-04"
+    },
+    "current_bill_amount_bdt": 1850.50,
+    "due_date": "25-05-2025",
+    "status": "Due",
+    "short_description": "Monthly electricity consumption bill based on meter reading.",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Upay", "Bank Transfer", "Card"]
+    },
+    {
+    "id": "link39988",
+    "service_name": "WIfi Bill",
+    "company_name": "CloudOne Ltd.",
+    "image": "/link3.png",
+    "account_details": {
+    "account_number": "L3USER9988",
+    "customer_name": "Shatadru Paul"  
+    },
+    "billing_period": {
+    "month": "May 2025",
+    "start_date": "2025-05-01",
+    "end_date": "2025-05-31"
+    },
+    "current_bill_amount_bdt": 1200.00,
+    "due_date": "10-05-2025",
+    "status": "Due",
+    "short_description": "Monthly broadband internet subscription (15 Mbps Package).",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Card", "Bank Transfer", "Link3 Portal"]
+    },
+    {
+    "id": "gp1234",
+    "service_name": "Mobile Bill (Postpaid)",
+    "company_name": "Grameenphone Ltd.",
+    "image": "/gpSim.png",
+    "account_details": {
+    "account_number": "01715625781",
+    "customer_name": "Shatadru Paul"  
+    },  
+    "billing_period": {
+    "month": "April 2025",
+    "start_date": "2025-04-01",
+    "end_date": "2025-04-30"
+    },
+    "current_bill_amount_bdt": 755.80,
+    "due_date": "18-05-2025",
+    "status": "Due",
+    "short_description": "Monthly postpaid mobile bill including calls, data, and VAS.",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Upay", "Card", "MyGP App", "Bank App"]
+    },
+    {
+    "id": "bl5678",
+    "service_name": "Mobile Bill (Postpaid)",
+    "company_name": "Banglalink Digital Communications Ltd.",
+    "image": "/blSim.jpg",
+    "account_details": {
+    "account_number": "01915675678",
+    "customer_name": "Shatadru Paul"  
+    },
+    "billing_period": {
+    "month": "April 2025",
+    "start_date": "2025-04-01",
+    "end_date": "2025-04-30"
+    },
+    "current_bill_amount_bdt": 980.25,
+    "due_date": "19-05-2025",
+    "status": "due",
+    "short_description": "Monthly postpaid mobile bill. Already paid via bKash.",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Upay", "Card", "MyBL App", "Bank App"]
+    },
+    {
+    "id": "akash8901",
+    "service_name": "DTH Recharge",
+    "company_name": "Akash DTH",
+    "image": "/akashDth.jpg",
+    "account_details": {
+    "account_number": "12345678901",
+    "customer_name": "Shatadru Paul"  
+    },
+    "billing_period": {
+    "month": "May 2025 Subscription",
+    "start_date": "N/A",
+    "end_date": "N/A"
+    },
+    "current_bill_amount_bdt": 400.00,
+    "due_date": "08-05-2025",
+    "status": "Recharge Due",
+    "short_description": "Monthly subscription recharge for Akash Standard Package.",
+    "payment_options": ["bKash", "Nagad", "Rocket", "Upay", "Card", "Akash Website/App"]
+    }
+    ]
+
+
+  

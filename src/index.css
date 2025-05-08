@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import "tailwindcss";  
+@plugin "daisyui";
+
+/* 
+#B664D2 - light violet 
+#3023AE - deep violet
+#804AC4 - mid violet*/
+*{
+  font-family: "Open Sans", sans-serif;
+}
