@@ -65,7 +65,7 @@ const Profile = () => {
 
     return (
         <div className="flex flex-col items-center justify-center min-h-screen py-6">
-            <div className=" bg-linear-to-r from-[#DECEEB] to-[#804AC4] shadow-md rounded-lg p-8 w-full max-w-md">
+            <div className=" bg-linear-to-r from-[#DECEEB] to-[#804AC4] shadow-md rounded-lg p-8 w-full max-w-md ">
                 <div className="relative w-32 h-32 rounded-full overflow-hidden mx-auto mb-4">
                     <img
                         src={user?.photoURL || 'https://via.placeholder.com/300/804AC4/FFFFFF?Text=User'}
@@ -100,9 +100,9 @@ const Profile = () => {
             {/* Logout Confirmation Modal */}
             {isLogoutModalOpen && (
                 <div className="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-[#FBF3F1] rounded-md p-8 shadow-lg z-50">
-                    <h2 className="text-xl font-bold mb-6 text-[#804AC4]">Confirm Sign Out</h2>
-                    <p className="mb-6 text-gray-700">Are you sure you want to sign out?</p>
-                    <div className="flex justify-end gap-4">
+                    <h2 className="text-xl font-bold mb-6 text-[#804AC4]">Confirm Logout</h2>
+                    <p className="mb-6 text-center text-gray-700">Are you sure you want to sign out?</p>
+                    <div className="flex justify-center md:justify-end gap-4">
                         <button onClick={closeLogoutModal} className="btn bg-[#F5E1DA20] border-2 text-[#804AC4] border-[#B664D2] rounded-lg hover:bg-[#3FFF0070] hover:text-[#2F24AD]">Cancel</button>
                         <button onClick={handleSignOut} className="btn bg-[#F5E1DA20] border-2 text-[#804AC4] border-[#B664D2] rounded-lg hover:bg-[#FF000075] hover:text-[#2F24AD]">Log Out</button>
                     </div>

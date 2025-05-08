@@ -12,7 +12,7 @@ const Navbar = () => {
     const [isLogoutModalOpen, setIsLogoutModalOpen] = useState(false);
 
     const links = (
-        <div className='space-x-7 text-[#804AC4] font-bold flex flex-col md:flex-row lg:flex-row'>
+        <div className='space-x-7 text-[#804AC4] space-y-3 md:space-y-0 font-bold flex flex-col md:flex-row lg:flex-row'>
             <NavLink to={"/"} className={({ isActive }) => (isActive ? 'border-b-2 border-b-[#804AC4]' : 'hover:border-b-2 border-b-[#804AC4]')}   >Home</NavLink>
             <NavLink to={"/bills"} className={({ isActive }) => (isActive ? 'border-b-2 border-b-[#804AC4]' : 'hover:border-b-2 border-b-[#804AC4]')}>Bills</NavLink>
             <NavLink to={"/profile"} className={({ isActive }) => (isActive ? 'border-b-2 border-b-[#804AC4]' : 'hover:border-b-2 border-b-[#804AC4]')}>Profile</NavLink>
@@ -75,7 +75,7 @@ const Navbar = () => {
                     </div>
                 ) : (
                     <>
-                        <NavLink to={"/login"} className="btn bg-[#F5E1DA20] border-2 text-[#804AC4] border-[#B664D2] rounded-lg hover:bg-[#804AC4] hover:text-white">Login</NavLink>
+                        <NavLink to={"/login"} className="btn bg-[#F5E1DA20] border-2 text-[#804AC4] border-[#B664D2] rounded-lg hover:bg-[#804AC4] hover:text-white hidden md:flex">Login</NavLink>
                         <NavLink to={"/register"} className="btn bg-[#F5E1DA20] ml-3 border-2 text-[#804AC4] border-[#B664D2] rounded-lg hover:bg-[#804AC4] hover:text-white">Register</NavLink>
                     </>
                 )}
@@ -85,8 +85,8 @@ const Navbar = () => {
             {isLogoutModalOpen && (
                 <div className="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-[#FBF3F1] rounded-md p-8 shadow-lg z-50">
                     <h2 className="text-xl font-bold mb-6 text-[#804AC4]">Confirm Logout</h2>
-                    <p className="mb-6 text-gray-700">Are you sure you want to log out?</p>
-                    <div className="flex justify-end gap-4">
+                    <p className="mb-6 text-gray-700 text-center">Are you sure you want to log out?</p>
+                    <div className="flex justify-center md:justify-end gap-4">
                         <button
                             onClick={closeLogoutModal}
                             className="btn bg-[#F5E1DA20] border-2 text-[#804AC4] border-[#B664D2] rounded-lg hover:bg-[#3FFF0070] hover:text-[#2F24AD]"

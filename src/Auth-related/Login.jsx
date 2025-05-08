@@ -157,8 +157,8 @@ const Login = () => {
     };
 
     return (
-        <div className="bg-gray-900 mb-10 mt-3 rounded-2xl bg-[url('https://plus.unsplash.com/premium_photo-1668708034279-ab8fa3a9e19b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center h-screen flex justify-end items-center font-sans">
-            <div className="bg-white/10 rounded-xl mr-10 shadow-lg backdrop-filter backdrop-blur-md border border-white/30 p-10 w-96 max-w-md text-center">
+        <div className="bg-gray-900 mb-0 md:mb-5 lg:mb-10 mt-0 lg:mt-3 md:mt-3 md:rounded-2xl bg-[url('https://plus.unsplash.com/premium_photo-1668708034279-ab8fa3a9e19b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center h-screen flex justify-center md:justify-end items-center font-sans">
+            <div className="bg-white/10 rounded-xl mr-8 lg:mr-10 shadow-lg backdrop-filter backdrop-blur-md border border-white/30 p-5 md:p-10 w-96 max-w-md text-center mx-8">
                 <h2 className="text-3xl font-bold text-[#804AC4] mb-6">Login</h2>
                 <form onSubmit={handleLogin}>
                     <input

@@ -83,8 +83,8 @@ const Register = () => {
     };
 
     return (
-        <div className="bg-gray-900 mt-3 mb-10 rounded-2xl bg-[url('https://images.unsplash.com/photo-1539889500977-bc134ff525b9?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center h-screen flex justify-end items-center font-sans">
-            <div className="bg-white/10 rounded-xl mr-10 shadow-lg backdrop-filter backdrop-blur-md border border-white/30 py-6 px-10   w-96 max-w-md text-center">
+        <div className="bg-gray-900 md:mt-3 md:mb-6 lg:mb-10 md:rounded-2xl bg-[url('https://images.unsplash.com/photo-1539889500977-bc134ff525b9?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center h-screen flex justify-start md:justify-end items-center font-sans">
+            <div className="bg-white/10 rounded-xl mr-8 md:mr-10 shadow-lg backdrop-filter backdrop-blur-md border border-white/30 py-6 lg:px-10 md:px-8 px-6   w-96 max-w-md text-center mx-8">
                 <h2 className="text-3xl font-bold text-[#804AC4] mb-4">Register</h2>
                 <form onSubmit={handleregister}>
                     <input
